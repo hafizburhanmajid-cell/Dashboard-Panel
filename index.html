@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard">
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>Admin Panel</h2>
+            </div>
+            <nav>
+                <ul>
+                    <li>
+                        <a href="#">
+                            <i class="fa-solid fa-house"></i>
+                            Dashboard
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="fa-solid fa-chart-line"></i>
+                            Analytics
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="fa-solid fa-users"></i>
+                            Users
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Orders
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="fa-solid fa-envelope"></i>
+                            Messages
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="fa-solid fa-gear"></i>
+                            Settings
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="fa-solid fa-right-from-bracket"></i>
+                            Logout
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+        <header class="header">
+            <div class="search">
+                <input type="text" placeholder="Search...">
+            </div>
+            <div class="header-right">
+                <i class="fa-regular fa-bell"></i>
+                <img src="profile.png" alt="Profile">
+            </div>
+        </header>
+        <main class="main-content">
+            <section class="cards">
+                <div class="card">
+                    <h3>Total Users</h3>
+                    <p>2,350</p>
+                </div>
+                <div class="card">
+                    <h3>Total Sales</h3>
+                    <p>$18,000</p>
+                </div>
+                <div class="card">
+                    <h3>Orders</h3>
+                    <p>620</p>
+                </div>
+                <div class="card">
+                    <h3>Revenue</h3>
+                    <p>$42,500</p>
+                </div>
+                <div class="card">
+                    <h3>Products</h3>
+                    <p>180</p>
+                </div>
+                <div class="card">
+                    <h3>Visitors</h3>
+                    <p>12,450</p>
+                </div>
+            </section>
+            <section class="orders">
+                <h2>Recent Orders</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Customer</th>
+                            <th>Status</th>
+                            <th>Amount</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#1001</td>
+                            <td>Ali</td>
+                            <td>Delivered</td>
+                            <td>$250</td>
+                        </tr>
+                        <tr>
+                            <td>#1002</td>
+                            <td>Ahmed</td>
+                            <td>Pending</td>
+                            <td>$170</td>
+                        </tr>
+                        <tr>
+                            <td>#1003</td>
+                            <td>Sara</td>
+                            <td>Shipped</td>
+                            <td>$430</td>
+                        </tr>
+                        <tr>
+                            <td>#1004</td>
+                            <td>Zain</td>
+                            <td>Delivered</td>
+                            <td>$210</td>
+                        </tr>
+                        <tr>
+                            <td>#1005</td>
+                            <td>Ayesha</td>
+                            <td>Cancelled</td>
+                            <td>$95</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+        <footer class="footer">
+            <p>&copy; 2026 Admin Dashboard. All Rights Reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
